@@ -14,11 +14,15 @@ export default function Home() {
       <section className="relative h-screen w-full overflow-hidden">
         {/* Background Image */}
         <div className="absolute inset-0">
-          <img
-            src="/hero-bg.svg"
-            alt="Premium motorcycle"
+          <video
+            autoPlay
+            loop
+            muted
+            playsInline
             className="w-full h-full object-cover"
-          />
+          >
+            <source src="/hero/bigwing-hero.mp4" type="video/mp4" />
+          </video>
           <div className="absolute inset-0 hero-overlay" />
         </div>
 
@@ -34,17 +38,9 @@ export default function Home() {
               BigWing Vizag
             </h1>
           </div>
-          <div className="animate-fade-in-delay">
-            <p className="text-white/70 text-lg md:text-xl font-light tracking-wide mb-12">
-              Premium Motorcycling Experience
-            </p>
-          </div>
-          <div className="animate-fade-in-delay-2 flex flex-col sm:flex-row gap-4">
+          <div className="animate-fade-in-delay-2 mt-8">
             <Link to="/motorcycles" className="btn-primary">
               Explore Motorcycles
-            </Link>
-            <Link to="/contact" className="btn-secondary">
-              Book a Test Ride
             </Link>
           </div>
         </div>

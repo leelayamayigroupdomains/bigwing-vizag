@@ -27,6 +27,9 @@ export default function About() {
         <div className="container-premium section-padding">
           <div className="max-w-3xl">
             <p className="text-white/70 text-xl md:text-2xl font-light leading-relaxed mb-8">
+              BigWing Vizag was established in <span className="text-white font-medium">November 2020</span> by <span className="text-white font-medium">Leelamayi Automobiles</span>, bringing Honda's premium motorcycling experience to Visakhapatnam.
+            </p>
+            <p className="text-white/50 text-lg leading-relaxed mb-6">
               At Honda BigWing Vizag, we believe motorcycling is more than transportation. It is a passion, a lifestyle, and an expression of freedom.
             </p>
             <p className="text-white/50 text-lg leading-relaxed mb-6">
@@ -34,9 +37,6 @@ export default function About() {
             </p>
             <p className="text-white/50 text-lg leading-relaxed">
               Our commitment extends beyond sales. We provide comprehensive after-sales support, genuine parts, and expert service to ensure your riding experience remains exceptional for years to come.
-            </p>
-            <p className="text-white/50 text-lg leading-relaxed mt-6">
-              BigWing Vizag is led by <span className="text-white font-medium">Leelamayi Automobiles</span>, and has been serving the motorcycling community of Visakhapatnam since its establishment in <span className="text-white font-medium">November 2020</span>.
             </p>
           </div>
         </div>
