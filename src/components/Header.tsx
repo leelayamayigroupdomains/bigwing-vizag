@@ -23,7 +23,7 @@ export default function Header() {
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
             ? 'bg-charcoal-dark/95 backdrop-blur-md py-3 shadow-2xl'
-            : 'bg-transparent py-5'
+            : 'bg-charcoal-dark py-5'
         }`}
       >
         <div className="container-premium section-padding flex items-center justify-between">

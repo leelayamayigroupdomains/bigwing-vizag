@@ -1,7 +1,23 @@
+import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 
+const mobileImages = [
+  '/hero/mobile-hero1.png',
+  '/hero/mobile-hero2.png',
+  '/hero/mobile-hero3.png',
+];
+
 export default function Home() {
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % mobileImages.length);
+    }, 4000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <>
       <SEO
@@ -12,8 +28,8 @@ export default function Home() {
 
       {/* Hero Section */}
       <section className="relative h-screen w-full overflow-hidden">
-        {/* Background Image */}
-        <div className="absolute inset-0">
+        {/* Desktop Video (md and up) */}
+        <div className="absolute inset-0 hidden md:block">
           <video
             autoPlay
             loop
@@ -23,6 +39,25 @@ export default function Home() {
           >
             <source src="/hero/bigwing-hero.mp4" type="video/mp4" />
           </video>
+          <div className="absolute inset-0 hero-overlay" />
+        </div>
+
+        {/* Mobile Carousel (below md) */}
+        <div className="absolute inset-0 md:hidden">
+          {mobileImages.map((img, index) => (
+            <div
+              key={index}
+              className={`absolute inset-0 transition-opacity duration-1000 ${
+                index === currentSlide ? 'opacity-100' : 'opacity-0'
+              }`}
+            >
+              <img
+                src={img}
+                alt={`BigWing Vizag ${index + 1}`}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          ))}
           <div className="absolute inset-0 hero-overlay" />
         </div>
 
@@ -45,8 +80,20 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Scroll indicator */}
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-fade-in-delay-2">
+        {/* Mobile carousel dots */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-2 md:hidden">
+          {mobileImages.map((_, index) => (
+            <span
+              key={index}
+              className={`block w-2 h-2 rounded-full transition-all duration-300 ${
+                index === currentSlide ? 'bg-honda-red' : 'bg-white/30'
+              }`}
+            />
+          ))}
+        </div>
+
+        {/* Desktop scroll indicator */}
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-fade-in-delay-2 hidden md:block">
           <div className="w-px h-12 bg-white/30 mx-auto">
             <div className="w-px h-4 bg-white animate-bounce mx-auto" />
           </div>
