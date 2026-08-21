@@ -1,23 +1,23 @@
 export const siteConfig = {
-  name: 'BigWing Vizag',
+  name: 'Leela Honda BigWing Vizag',
   phone: '073375 05151',
   phoneRaw: '+917337505151',
   whatsapp: '917337505151',
-  whatsappMessage: 'Hello BigWing Vizag, I would like to know more about Honda premium motorcycles.',
+  whatsappMessage: 'Hello Leela Honda BigWing Vizag, I would like to know more about Honda premium motorcycles.',
   instagram: 'https://www.instagram.com/hondabigwingvizag/?hl=en',
   instagramHandle: '@hondabigwingvizag',
   email: 'info@bigwingvizag.com',
-  address: 'Rama Talkies Rd, Asilmetta, Visakhapatnam, Andhra Pradesh 530013',
+  address: 'G1&G2 Floors, Pampana Plaza, Near Ramatalkies Theater, Visakhapatnam - 530003',
   addressShort: 'Asilmetta, Visakhapatnam',
-  mapEmbedUrl: 'https://www.google.com/maps?q=Honda+BigWing+Vizag,+Rama+Talkies+Rd,+Asilmetta,+Visakhapatnam,+Andhra+Pradesh+530013&output=embed',
+  mapEmbedUrl: 'https://www.google.com/maps?q=Leela+Honda+BigWing+Vizag,+Pampana+Plaza,+Near+Ramatalikes+Theater,+Visakhapatnam+530003&output=embed',
   hours: [
     { day: 'Monday - Saturday', time: '9:30 AM - 7:30 PM' },
     { day: 'Sunday', time: '9:30 AM - 1:30 PM' },
   ],
   branches: [
     {
-      name: 'Head Office - Asilmetta',
-      address: 'Rama Talkies Rd, Asilmetta, Visakhapatnam, Andhra Pradesh 530013',
+      name: 'Showroom - Ramatalkies',
+      address: 'G1&G2 Floors, Pampana Plaza, Near Ramatalkies Theater, Visakhapatnam - 530003',
       phone: '073375 05151',
       phoneRaw: '+917337505151',
     },
@@ -27,6 +27,16 @@ export const siteConfig = {
       phone: '087126 29763',
       phoneRaw: '+918712629763',
     },
+    {
+      name: 'Service Center - Allipuram',
+      address: 'Leela Honda BigWing Service, D.NO: 30-12-30, Ranga Street, Ward 23, Near Hotel Rajdhani Grand, Allipuram, Visakhapatnam - 530020',
+      phone: '7337505454',
+      phoneRaw: '+917337505454',
+    },
+  ],
+  serviceHours: [
+    { day: 'Monday - Saturday', time: '9:30 AM - 7:30 PM' },
+    { day: 'Sunday', time: 'Closed' },
   ],
 };
 

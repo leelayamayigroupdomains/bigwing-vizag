@@ -32,8 +32,8 @@ export default function Header() {
             <div className="flex items-center gap-2">
               <img src="/BigwingLogo.png" alt="BigWing Logo" className="h-16 w-auto border-0 outline-none ring-0" />
               <div className="flex flex-col leading-none">
-                <span className="text-white font-bold text-lg tracking-tight">BigWing</span>
-                <span className="text-honda-red text-xs font-semibold tracking-[0.2em] uppercase">Vizag</span>
+                <span className="text-white font-bold text-lg tracking-tight">Leela Honda</span>
+                <span className="text-honda-red text-xs font-semibold tracking-[0.2em] uppercase">BigWing Vizag</span>
               </div>
             </div>
           </Link>

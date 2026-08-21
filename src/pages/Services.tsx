@@ -76,27 +76,23 @@ export default function Services() {
           <h2 className="text-white text-3xl md:text-4xl font-bold tracking-tight mb-12">
             Our Service Centers
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {siteConfig.branches.map((branch) => (
-              <div key={branch.name} className="border border-white/10 p-8">
-                <h3 className="text-white text-xl font-bold mb-4">{branch.name}</h3>
-                <p className="text-white/50 text-sm leading-relaxed mb-6">{branch.address}</p>
-                <div className="pt-4 border-t border-white/5">
-                  <p className="text-white/40 text-xs tracking-wide uppercase mb-2">Service Booking</p>
-                  <a
-                    href={`tel:${branch.phoneRaw}`}
-                    className="text-white text-lg font-bold hover:text-honda-red transition-colors duration-300"
-                  >
-                    {branch.phone}
-                  </a>
-                </div>
-              </div>
-            ))}
+          <div className="border border-white/10 p-8 max-w-2xl">
+            <h3 className="text-white text-xl font-bold mb-4">{siteConfig.branches[2].name}</h3>
+            <p className="text-white/50 text-sm leading-relaxed mb-6">{siteConfig.branches[2].address}</p>
+            <div className="pt-4 border-t border-white/5">
+              <p className="text-white/40 text-xs tracking-wide uppercase mb-2">Service Booking</p>
+              <a
+                href={`tel:${siteConfig.branches[2].phoneRaw}`}
+                className="text-white text-lg font-bold hover:text-honda-red transition-colors duration-300"
+              >
+                {siteConfig.branches[2].phone}
+              </a>
+            </div>
           </div>
           <div className="mt-8">
-            <p className="text-white/40 text-sm tracking-wide uppercase mb-2">Business Hours</p>
+            <p className="text-white/40 text-sm tracking-wide uppercase mb-2">Service Hours</p>
             <ul className="space-y-1">
-              {siteConfig.hours.map((h) => (
+              {siteConfig.serviceHours.map((h) => (
                 <li key={h.day} className="flex justify-between max-w-xs">
                   <span className="text-white/50 text-sm">{h.day}</span>
                   <span className="text-white/70 text-sm">{h.time}</span>
