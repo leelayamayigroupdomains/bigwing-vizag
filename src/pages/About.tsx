@@ -33,7 +33,7 @@ export default function About() {
               At Honda BigWing Vizag, we believe motorcycling is more than transportation. It is a passion, a lifestyle, and an expression of freedom.
             </p>
             <p className="text-white/50 text-lg leading-relaxed mb-6">
-              As an authorized Honda premium dealership in Visakhapatnam, we are dedicated to bringing the finest motorcycles to riders who demand excellence. From the agile CB300R to the legendary Gold Wing, every machine in our lineup represents the pinnacle of Japanese engineering.
+              As an authorized Honda premium dealership in Visakhapatnam, we are dedicated to bringing the finest motorcycles to riders who demand excellence. From the agile CB300R to the versatile Transalp, every machine in our lineup represents the pinnacle of Japanese engineering.
             </p>
             <p className="text-white/50 text-lg leading-relaxed">
               Our commitment extends beyond sales. We provide comprehensive after-sales support, genuine parts, and expert service to ensure your riding experience remains exceptional for years to come.
@@ -62,7 +62,7 @@ export default function About() {
             </div>
             <div className="aspect-[4/3] overflow-hidden bg-charcoal-light">
               <img
-                src="https://placehold.co/1200x900/1a1a1a/ffffff?text=Motorcycle+Display+Area"
+                src="/showroom/displayarea.jpeg"
                 alt="Motorcycle Display Area"
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
@@ -70,7 +70,7 @@ export default function About() {
             </div>
             <div className="aspect-[4/3] overflow-hidden bg-charcoal-light">
               <img
-                src="https://placehold.co/1200x900/1a1a1a/ffffff?text=Premium+Motorcycle+Display"
+                src="/showroom/premiummotorcycledisplayarea.jpeg"
                 alt="Premium Motorcycle on Display"
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
@@ -78,7 +78,7 @@ export default function About() {
             </div>
             <div className="aspect-[4/3] overflow-hidden bg-charcoal-light">
               <img
-                src="https://placehold.co/1200x900/1a1a1a/ffffff?text=Customer+Lounge"
+                src="/showroom/customerlongue.jpeg"
                 alt="Customer Lounge"
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"

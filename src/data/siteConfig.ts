@@ -27,11 +27,19 @@ export const siteConfig = {
       phone: '087126 29763',
       phoneRaw: '+918712629763',
     },
+  ],
+  serviceCenters: [
     {
       name: 'Service Center - Allipuram',
       address: 'Leela Honda BigWing Service, D.NO: 30-12-30, Ranga Street, Ward 23, Near Hotel Rajdhani Grand, Allipuram, Visakhapatnam - 530020',
       phone: '7337505454',
       phoneRaw: '+917337505454',
+    },
+    {
+      name: 'Service Center - Gajuwaka',
+      address: 'D.NO: 26, Revenue Ward 61, 14-13/4, Chinna Gantyada Road, Beside Axis Bank, Chaitanya Nagar, Gajuwaka, Andhra Pradesh 530026',
+      phone: '087126 29763',
+      phoneRaw: '+918712629763',
     },
   ],
   serviceHours: [

@@ -80,7 +80,7 @@ export default function MotorcycleDetail() {
                 ))}
               </div>
               <div className="mt-6 pt-6 border-t border-white/10">
-                <span className="text-white/50 text-sm tracking-wide">Price Range</span>
+                <span className="text-white/50 text-sm tracking-wide">Ex-showroom Price</span>
                 <p className="text-white text-2xl font-bold mt-1">{motorcycle.priceRange}</p>
                 <p className="text-white/30 text-xs mt-1">*Ex-showroom, Visakhapatnam</p>
               </div>

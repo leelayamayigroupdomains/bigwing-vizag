@@ -35,7 +35,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '190 kg' },
       { label: 'Fuel Capacity', value: '15.5 litres' },
     ],
-    priceRange: 'Rs.7.50 - 8.00 Lakh',
+    priceRange: 'Rs. 10,49,000',
   },
   {
     id: 'xl750-transalp',
@@ -55,7 +55,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '208 kg' },
       { label: 'Fuel Capacity', value: '16.9 litres' },
     ],
-    priceRange: 'Rs.11.00 - 12.00 Lakh',
+    priceRange: 'Rs. 13,20,000',
   },
   {
     id: 'nx500',
@@ -75,7 +75,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '196 kg' },
       { label: 'Fuel Capacity', value: '17.5 litres' },
     ],
-    priceRange: 'Rs.6.50 - 7.00 Lakh',
+    priceRange: 'Rs. 7,43,900',
   },
   {
     id: 'rebel-500',
@@ -95,7 +95,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '191 kg' },
       { label: 'Fuel Capacity', value: '11.2 litres' },
     ],
-    priceRange: 'Rs.4.50 - 5.00 Lakh',
+    priceRange: 'Rs. 5,12,000',
   },
   {
     id: 'cb350',
@@ -115,7 +115,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '179 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs.2.00 - 2.10 Lakh',
+    priceRange: 'Rs. 2,00,640 - 2,02,640',
   },
   {
     id: 'cb350rs',
@@ -135,7 +135,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '179 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs.2.14 - 2.16 Lakh',
+    priceRange: 'Rs. 1,97,940 - 2,00,430',
   },
   {
     id: 'hness-cb350',
@@ -155,7 +155,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '181 kg' },
       { label: 'Fuel Capacity', value: '15 litres' },
     ],
-    priceRange: 'Rs.2.10 - 2.15 Lakh',
+    priceRange: 'Rs. 1,95,900 - 1,97,393',
   },
   {
     id: 'nx200',
@@ -175,7 +175,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '147 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs.1.40 - 1.50 Lakh',
+    priceRange: 'Rs. 1,60,592',
   },
   {
     id: 'hornet-2.0',
@@ -195,7 +195,7 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '142 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs.1.40 - 1.50 Lakh',
+    priceRange: 'Rs. 1,49,598',
   },
 ];
 
