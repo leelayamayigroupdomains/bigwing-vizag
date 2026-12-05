@@ -32,22 +32,26 @@ export default function Header() {
             <div className="flex items-center gap-2">
               <img src="/BigwingLogo.png" alt="BigWing Logo" className="h-16 w-auto border-0 outline-none ring-0" />
               <div className="flex flex-col leading-none">
-                <span className="text-white font-bold text-lg tracking-tight">Leela Honda</span>
-                <span className="text-honda-red text-xs font-semibold tracking-[0.2em] uppercase">BigWing Vizag</span>
+                <span className="text-white font-bold text-xl md:text-2xl tracking-tight">
+                  {siteConfig.brandName}
+                </span>
+                <span className="text-honda-red text-[10px] md:text-xs font-semibold tracking-[0.2em] uppercase mt-0.5">
+                  by {siteConfig.dealerName}
+                </span>
               </div>
             </div>
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-8">
-            {navLinks.map((link) => (
+          <nav className="hidden lg:flex items-center gap-2">
+            {navLinks.filter((link) => link.path !== '/').map((link) => (
               <Link
                 key={link.path}
                 to={link.path}
-                className={`text-sm font-medium tracking-wide transition-colors duration-300 ${
+                className={`text-sm font-medium tracking-wide transition-all duration-300 px-3 py-1.5 rounded-md ${
                   location.pathname === link.path
-                    ? 'text-honda-red'
-                    : 'text-white/80 hover:text-white'
+                    ? 'bg-honda-red text-white'
+                    : 'text-white/70 hover:bg-white/5 hover:text-white'
                 }`}
               >
                 {link.name}
@@ -113,7 +117,7 @@ export default function Header() {
         }`}
       >
         <div className="flex flex-col items-center justify-center h-full gap-8">
-          {navLinks.map((link) => (
+          {navLinks.filter((link) => link.path !== '/').map((link) => (
             <Link
               key={link.path}
               to={link.path}

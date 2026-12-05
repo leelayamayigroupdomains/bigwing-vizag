@@ -1,5 +1,7 @@
 export const siteConfig = {
-  name: 'Leela Honda BigWing Vizag',
+  brandName: 'BigWing Vizag',
+  dealerName: 'Leela Honda',
+  fullName: 'Leela Honda BigWing Vizag',
   phone: '073375 05151',
   phoneRaw: '+917337505151',
   whatsapp: '917337505151',

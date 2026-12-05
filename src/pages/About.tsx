@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import { siteConfig } from '../data/siteConfig';
 
 export default function About() {
   return (
@@ -27,7 +28,11 @@ export default function About() {
         <div className="container-premium section-padding">
           <div className="max-w-3xl">
             <p className="text-white/70 text-xl md:text-2xl font-light leading-relaxed mb-8">
-              BigWing Vizag was established in <span className="text-white font-medium">November 2020</span> by <span className="text-white font-medium">Leelamayi Automobiles</span>, bringing Honda's premium motorcycling experience to Visakhapatnam.
+              BigWing Vizag was established in <span className="text-white font-medium">November 2020</span> by{' '}
+              <span className="text-white font-medium">Leelamayi Automobiles</span>, bringing Honda's premium motorcycling
+              experience to Visakhapatnam. The dealership is operated as{' '}
+              <span className="text-white font-medium">{siteConfig.dealerName}</span>, an authorised Honda BigWing
+              dealership.
             </p>
             <p className="text-white/50 text-lg leading-relaxed mb-6">
               At Honda BigWing Vizag, we believe motorcycling is more than transportation. It is a passion, a lifestyle, and an expression of freedom.

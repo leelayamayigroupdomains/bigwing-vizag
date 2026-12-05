@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import { siteConfig } from '../data/siteConfig';
 
 const mobileImages = [
   '/hero/mobile-hero1.png',
@@ -65,13 +66,8 @@ export default function Home() {
         <div className="relative h-full flex flex-col items-center justify-center text-center px-6">
           <div className="animate-fade-in-up">
             <h1 className="text-white text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-2">
-              Leela Honda
+              {siteConfig.brandName}
             </h1>
-          </div>
-          <div className="animate-fade-in-delay">
-            <p className="text-honda-red text-2xl md:text-4xl font-semibold tracking-[0.2em] uppercase mb-4">
-              BigWing Vizag
-            </p>
           </div>
           <div className="animate-fade-in-delay-2 mt-8">
             <Link to="/motorcycles" className="btn-primary">

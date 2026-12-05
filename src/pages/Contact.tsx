@@ -19,6 +19,10 @@ export default function Contact() {
           <h1 className="text-white text-4xl md:text-6xl font-bold tracking-tight mb-4">
             Contact Us
           </h1>
+          <p className="text-white/90 text-sm md:text-base font-semibold tracking-wide mb-4">
+            {siteConfig.brandName} · Authorised Honda Dealer by{' '}
+            <span className="text-honda-red">{siteConfig.dealerName}</span>
+          </p>
           <p className="text-white/50 text-lg max-w-2xl">
             Book a test ride, schedule a service, or simply visit us. We are here to help you find your perfect ride.
           </p>

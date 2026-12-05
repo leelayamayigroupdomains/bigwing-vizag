@@ -1,8 +1,12 @@
+import { useState } from 'react';
 import SEO from '../components/SEO';
 import MotorcycleCard from '../components/MotorcycleCard';
+import PricingModal from '../components/PricingModal';
 import { motorcycles } from '../data/motorcycles';
 
 export default function Motorcycles() {
+  const [pricingMotorcycle, setPricingMotorcycle] = useState<typeof motorcycles[number] | null>(null);
+
   return (
     <>
       <SEO
@@ -31,11 +35,23 @@ export default function Motorcycles() {
         <div className="container-premium section-padding">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
             {motorcycles.map((motorcycle) => (
-              <MotorcycleCard key={motorcycle.id} motorcycle={motorcycle} />
+              <MotorcycleCard
+                key={motorcycle.id}
+                motorcycle={motorcycle}
+                onPriceClick={setPricingMotorcycle}
+              />
             ))}
           </div>
         </div>
       </section>
+
+      {/* Pricing floating card (rendered outside any link so backdrop clicks don't navigate) */}
+      {pricingMotorcycle && (
+        <PricingModal
+          motorcycle={pricingMotorcycle}
+          onClose={() => setPricingMotorcycle(null)}
+        />
+      )}
     </>
   );
 }

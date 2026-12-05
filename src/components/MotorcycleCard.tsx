@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { Motorcycle } from '../data/motorcycles';
 
-export default function MotorcycleCard({ motorcycle }: { motorcycle: Motorcycle }) {
+export default function MotorcycleCard({ motorcycle, onPriceClick }: { motorcycle: Motorcycle; onPriceClick?: (m: Motorcycle) => void }) {
   return (
     <Link
       to={`/motorcycles/${motorcycle.id}`}
@@ -25,9 +25,44 @@ export default function MotorcycleCard({ motorcycle }: { motorcycle: Motorcycle 
           <p className="text-white/50 text-sm">{motorcycle.tagline}</p>
         </div>
       </div>
-      <div className="mt-4 flex items-center justify-between">
-        <span className="text-white/40 text-sm">{motorcycle.priceRange}</span>
-        <span className="text-white text-sm font-medium tracking-wide group-hover:text-honda-red transition-colors duration-300 flex items-center gap-2">
+      <div className="mt-4 flex items-start justify-between gap-4">
+        <div className="flex flex-col gap-1.5">
+          <div className="flex flex-col">
+            <span className="text-white/40 text-xs uppercase tracking-wider">
+              Ex-Showroom
+            </span>
+            <span className="text-white text-sm font-medium">
+              {motorcycle.priceRange}
+            </span>
+          </div>
+          {motorcycle.onRoadPriceRange && onPriceClick ? (
+            <span
+              role="button"
+              tabIndex={0}
+              onClick={(e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                onPriceClick(motorcycle);
+              }}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  e.stopPropagation();
+                  onPriceClick(motorcycle);
+                }
+              }}
+              className="flex flex-col cursor-pointer hover:text-honda-red transition-colors focus:outline-none"
+            >
+              <span className="text-honda-red text-xs uppercase tracking-wider">
+                On-Road Price
+              </span>
+              <span className="text-white text-sm font-bold">
+                {motorcycle.onRoadPriceRange}
+              </span>
+            </span>
+          ) : null}
+        </div>
+        <span className="text-white text-sm font-medium tracking-wide flex items-center gap-2 whitespace-nowrap shrink-0">
           Explore
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />

@@ -3,6 +3,17 @@ export interface MotorcycleSpec {
   value: string;
 }
 
+export interface PriceBreakdown {
+  variant: string;
+  exShowroom: number;
+  roadTax: number;
+  regCharges: number;
+  insurance: number;
+  accessories: number;
+  extendedWarranty: number;
+  onRoad: number;
+}
+
 export interface Motorcycle {
   id: string;
   name: string;
@@ -14,6 +25,8 @@ export interface Motorcycle {
   gallery: string[];
   specs: MotorcycleSpec[];
   priceRange: string;
+  onRoadPriceRange?: string;
+  priceBreakdown?: PriceBreakdown[];
 }
 
 export const motorcycles: Motorcycle[] = [
@@ -115,7 +128,30 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '179 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs. 2,00,640 - 2,02,640',
+    priceRange: 'Rs. 1,97,900 - 1,99,900',
+    onRoadPriceRange: 'Rs. 2,43,649 - 2,45,953',
+    priceBreakdown: [
+      {
+        variant: 'CB 350 DLX',
+        exShowroom: 197900,
+        roadTax: 26150,
+        regCharges: 935,
+        insurance: 13782,
+        accessories: 2883,
+        extendedWarranty: 1999,
+        onRoad: 243649,
+      },
+      {
+        variant: 'CB 350 Chrome',
+        exShowroom: 199900,
+        roadTax: 26410,
+        regCharges: 935,
+        insurance: 13826,
+        accessories: 2883,
+        extendedWarranty: 1999,
+        onRoad: 245953,
+      },
+    ],
   },
   {
     id: 'cb350rs',
@@ -135,7 +171,30 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '179 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs. 1,97,940 - 2,00,430',
+    priceRange: 'Rs. 1,99,900 - 2,02,500',
+    onRoadPriceRange: 'Rs. 2,45,924 - 2,48,923',
+    priceBreakdown: [
+      {
+        variant: 'CB 350 RS STD',
+        exShowroom: 199900,
+        roadTax: 26410,
+        regCharges: 935,
+        insurance: 13826,
+        accessories: 2854,
+        extendedWarranty: 1999,
+        onRoad: 245924,
+      },
+      {
+        variant: 'CB 350 RS DLX',
+        exShowroom: 202500,
+        roadTax: 26750,
+        regCharges: 935,
+        insurance: 13885,
+        accessories: 2854,
+        extendedWarranty: 1999,
+        onRoad: 248923,
+      },
+    ],
   },
   {
     id: 'hness-cb350',
@@ -155,7 +214,30 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '181 kg' },
       { label: 'Fuel Capacity', value: '15 litres' },
     ],
-    priceRange: 'Rs. 1,95,900 - 1,97,393',
+    priceRange: 'Rs. 2,02,700 - 2,04,700',
+    onRoadPriceRange: 'Rs. 2,50,603 - 2,52,917',
+    priceBreakdown: [
+      {
+        variant: 'CB350C DLX',
+        exShowroom: 202700,
+        roadTax: 26780,
+        regCharges: 935,
+        insurance: 13889,
+        accessories: 4300,
+        extendedWarranty: 1999,
+        onRoad: 250603,
+      },
+      {
+        variant: 'CB350C DLX PRO SE',
+        exShowroom: 204700,
+        roadTax: 27050,
+        regCharges: 935,
+        insurance: 13933,
+        accessories: 4300,
+        extendedWarranty: 1999,
+        onRoad: 252917,
+      },
+    ],
   },
   {
     id: 'nx200',
@@ -175,7 +257,20 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '147 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs. 1,60,592',
+    priceRange: 'Rs. 1,60,595',
+    onRoadPriceRange: 'Rs. 2,00,472',
+    priceBreakdown: [
+      {
+        variant: 'NX-200',
+        exShowroom: 160595,
+        roadTax: 21220,
+        regCharges: 935,
+        insurance: 12944,
+        accessories: 3450,
+        extendedWarranty: 1328,
+        onRoad: 200472,
+      },
+    ],
   },
   {
     id: 'hornet-2.0',
@@ -195,7 +290,20 @@ export const motorcycles: Motorcycle[] = [
       { label: 'Kerb Weight', value: '142 kg' },
       { label: 'Fuel Capacity', value: '12 litres' },
     ],
-    priceRange: 'Rs. 1,49,598',
+    priceRange: 'Rs. 1,49,600',
+    onRoadPriceRange: 'Rs. 1,87,566',
+    priceBreakdown: [
+      {
+        variant: 'Hornet 2.0',
+        exShowroom: 149600,
+        roadTax: 19770,
+        regCharges: 935,
+        insurance: 12697,
+        accessories: 3450,
+        extendedWarranty: 1114,
+        onRoad: 187566,
+      },
+    ],
   },
 ];
 
