@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { navLinks, siteConfig } from '../data/siteConfig';
+import ThemeToggle from './ThemeToggle';
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -20,10 +21,10 @@ export default function Header() {
   return (
     <>
       <header
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
+        className={`on-dark fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           scrolled
-            ? 'bg-charcoal-dark/95 backdrop-blur-md py-3 shadow-2xl'
-            : 'bg-charcoal-dark py-5'
+            ? 'bg-[#141414]/95 backdrop-blur-md py-3 shadow-2xl'
+            : 'bg-[#141414] py-5'
         }`}
       >
         <div className="container-premium section-padding flex items-center justify-between">
@@ -44,7 +45,7 @@ export default function Header() {
                 to={link.path}
                 className={`text-sm font-medium tracking-wide transition-all duration-300 px-3 py-1.5 rounded-md ${
                   location.pathname === link.path
-                    ? 'bg-honda-red text-white'
+                    ? 'bg-honda-red text-[rgb(var(--on-accent))]'
                     : 'text-white/70 hover:bg-white/5 hover:text-white'
                 }`}
               >
@@ -55,6 +56,7 @@ export default function Header() {
 
           {/* Right side - Social + CTA */}
           <div className="hidden lg:flex items-center gap-5">
+            <ThemeToggle />
             <a
               href={siteConfig.instagram}
               target="_blank"
@@ -86,27 +88,30 @@ export default function Header() {
                 <path d="M20.487 17.14l-4.065-3.696a1.001 1.001 0 00-1.391.043l-2.393 2.461c-.576-.11-1.734-.471-2.926-1.66-1.192-1.188-1.553-2.349-1.66-2.926l2.459-2.394a1 1 0 00.043-1.391L6.859 3.514a1 1 0 00-1.391-.087l-2.17 1.861a1 1 0 00-.291.649c-.015.25-.301 6.172 4.291 10.766C11.783 20.535 16.748 21 18.099 21c.202 0 .326-.006.359-.008a.998.998 0 00.648-.291l1.86-2.17a1 1 0 00-.086-1.391z" />
               </svg>
             </a>
-            <Link to="/contact" className="btn-primary text-[12px] px-[27px] py-[12px]">
+            <Link to="/contact" className="btn-primary text-[11px] px-4 py-2">
               Book a Test Ride
             </Link>
           </div>
 
-          {/* Mobile menu button */}
-          <button
-            className="lg:hidden flex flex-col gap-1.5 p-2"
-            onClick={() => setIsOpen(!isOpen)}
-            aria-label="Menu"
-          >
-            <span className={`block w-6 h-0.5 bg-white transition-all duration-300 ${isOpen ? 'rotate-45 translate-y-2' : ''}`} />
-            <span className={`block w-6 h-0.5 bg-white transition-all duration-300 ${isOpen ? 'opacity-0' : ''}`} />
-            <span className={`block w-6 h-0.5 bg-white transition-all duration-300 ${isOpen ? '-rotate-45 -translate-y-2' : ''}`} />
-          </button>
+          {/* Mobile: theme toggle + menu button */}
+          <div className="flex items-center gap-2 lg:hidden">
+            <ThemeToggle />
+            <button
+              className="flex flex-col gap-1.5 p-2"
+              onClick={() => setIsOpen(!isOpen)}
+              aria-label="Menu"
+            >
+              <span className={`block w-6 h-0.5 bg-white transition-all duration-300 ${isOpen ? 'rotate-45 translate-y-2' : ''}`} />
+              <span className={`block w-6 h-0.5 bg-white transition-all duration-300 ${isOpen ? 'opacity-0' : ''}`} />
+              <span className={`block w-6 h-0.5 bg-white transition-all duration-300 ${isOpen ? '-rotate-45 -translate-y-2' : ''}`} />
+            </button>
+          </div>
         </div>
       </header>
 
       {/* Mobile menu */}
       <div
-        className={`fixed inset-0 z-40 bg-charcoal-dark transition-all duration-500 lg:hidden ${
+        className={`on-dark fixed inset-0 z-40 bg-[#141414] transition-all duration-500 lg:hidden ${
           isOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         }`}
       >
@@ -125,7 +130,7 @@ export default function Header() {
           <Link to="/contact" className="btn-primary mt-4">
             Book a Test Ride
           </Link>
-          <div className="flex gap-6 mt-8">
+          <div className="flex items-center gap-6 mt-8">
             <a href={siteConfig.instagram} target="_blank" rel="noopener noreferrer" className="text-white/60 hover:text-white" aria-label="Instagram">
               <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />

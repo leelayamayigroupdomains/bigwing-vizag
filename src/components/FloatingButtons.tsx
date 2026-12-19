@@ -1,8 +1,27 @@
+import { useEffect, useState } from 'react';
 import { siteConfig } from '../data/siteConfig';
 
 export default function FloatingButtons() {
+  const [hideOnFooter, setHideOnFooter] = useState(false);
+
+  useEffect(() => {
+    const footer = document.querySelector('footer');
+    if (!footer || typeof IntersectionObserver === 'undefined') return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => setHideOnFooter(entry.isIntersecting),
+      { rootMargin: '0px 0px -60px 0px' }
+    );
+    observer.observe(footer);
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <div className="fixed bottom-6 right-6 z-40 flex flex-col gap-3 lg:hidden">
+    <div
+      className={`on-dark fixed bottom-6 right-6 z-40 flex flex-col gap-3 lg:hidden transition-all duration-300 ${
+        hideOnFooter ? 'opacity-0 translate-y-4 pointer-events-none' : 'opacity-100 translate-y-0'
+      }`}
+    >
       {/* WhatsApp */}
       <a
         href={`https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(siteConfig.whatsappMessage)}`}
@@ -22,7 +41,7 @@ export default function FloatingButtons() {
         className="w-14 h-14 rounded-full bg-honda-red flex items-center justify-center shadow-lg shadow-black/30 transition-all duration-300 hover:scale-110 active:scale-95"
         aria-label="Call"
       >
-        <svg className="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+        <svg className="w-6 h-6 text-[rgb(var(--on-accent))]" fill="currentColor" viewBox="0 0 24 24">
           <path d="M20.487 17.14l-4.065-3.696a1.001 1.001 0 00-1.391.043l-2.393 2.461c-.576-.11-1.734-.471-2.926-1.66-1.192-1.188-1.553-2.349-1.66-2.926l2.459-2.394a1 1 0 00.043-1.391L6.859 3.514a1 1 0 00-1.391-.087l-2.17 1.861a1 1 0 00-.291.649c-.015.25-.301 6.172 4.291 10.766C11.783 20.535 16.748 21 18.099 21c.202 0 .326-.006.359-.008a.998.998 0 00.648-.291l1.86-2.17a1 1 0 00-.086-1.391z" />
         </svg>
       </a>

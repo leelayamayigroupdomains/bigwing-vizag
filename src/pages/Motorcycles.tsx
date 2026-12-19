@@ -15,7 +15,7 @@ export default function Motorcycles() {
       {/* Page Header */}
       <section className="pt-32 pb-10 bg-charcoal-dark">
         <div className="container-premium section-padding">
-          <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+          <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
             The Lineup
           </p>
           <h1 className="text-white text-3xl md:text-5xl font-bold tracking-tight mb-4">

@@ -28,7 +28,7 @@ export default function Home() {
       />
 
       {/* Hero Section */}
-      <section className="relative h-screen w-full overflow-hidden">
+      <section className="on-dark relative h-screen w-full overflow-hidden">
         {/* Desktop Video (md and up) */}
         <div className="absolute inset-0 hidden md:block">
           <video

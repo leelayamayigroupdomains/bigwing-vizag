@@ -15,7 +15,7 @@ export default function Services() {
       <section className="pt-32 pb-10 bg-charcoal-dark">
         <div className="container-premium section-padding">
           <div className="max-w-2xl mb-10">
-            <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+            <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
               After-Sales Care
             </p>
             <h1 className="text-white text-3xl md:text-4xl font-bold tracking-tight mb-4">
@@ -72,7 +72,7 @@ export default function Services() {
       {/* Service Center Locations */}
       <section className="pt-10 pb-20 bg-charcoal-dark border-t border-white/5">
         <div className="container-premium section-padding">
-          <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+          <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
             Visit Us
           </p>
           <h2 className="text-white text-3xl md:text-4xl font-bold tracking-tight mb-12">

@@ -13,7 +13,7 @@ export default function Contact() {
       {/* Header */}
       <section className="pt-32 pb-10 bg-charcoal-dark">
         <div className="container-premium section-padding">
-          <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+          <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
             Get in Touch
           </p>
           <h1 className="text-white text-3xl md:text-5xl font-bold tracking-tight mb-4">
@@ -21,7 +21,7 @@ export default function Contact() {
           </h1>
           <p className="text-white/90 text-sm md:text-base font-semibold tracking-wide mb-4">
             {siteConfig.brandName} · Authorised Honda Dealer by{' '}
-            <span className="text-honda-red">{siteConfig.dealerName}</span>
+            <span className="text-honda-red font-bold uppercase tracking-wide">{siteConfig.dealerName}</span>
           </p>
           <p className="text-white/50 text-lg max-w-2xl">
             Book a test ride, schedule a service, or simply visit us. We are here to help you find your perfect ride.
@@ -159,18 +159,41 @@ export default function Contact() {
               </div>
             </div>
 
-            {/* Map */}
-            <div className="lg:h-full min-h-[400px] bg-charcoal-light overflow-hidden">
-              <iframe
-                src={siteConfig.mapEmbedUrl}
-                width="100%"
-                height="100%"
-                style={{ border: 0, minHeight: '400px' }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="BigWing Vizag Location"
-              />
+            {/* Maps — one per branch */}
+            <div className="space-y-6">
+              {siteConfig.branches.map((branch) => (
+                <div
+                  key={branch.name}
+                  className="border border-white/10 overflow-hidden bg-charcoal-light"
+                >
+                  <div className="flex items-start justify-between gap-3 px-4 py-3 border-b border-white/10">
+                    <div className="min-w-0">
+                      <p className="text-white text-sm font-semibold">{branch.name}</p>
+                      <p className="text-white/40 text-xs leading-relaxed mt-0.5">
+                        {branch.address}
+                      </p>
+                    </div>
+                    <a
+                      href={branch.directionsUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="shrink-0 text-honda-red text-xs font-semibold uppercase tracking-wide hover:underline"
+                    >
+                      Directions
+                    </a>
+                  </div>
+                  <iframe
+                    src={branch.mapEmbedUrl}
+                    width="100%"
+                    height="260"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title={`${branch.name} location`}
+                  />
+                </div>
+              ))}
             </div>
           </div>
         </div>

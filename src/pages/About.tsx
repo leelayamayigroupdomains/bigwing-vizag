@@ -15,7 +15,7 @@ export default function About() {
       <section className="pt-32 pb-20 bg-charcoal-dark">
         <div className="container-premium section-padding">
           <div className="max-w-3xl">
-            <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+            <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
               Our Story
             </p>
             <h1 className="text-white text-3xl md:text-5xl font-bold tracking-tight mb-8">
@@ -27,7 +27,7 @@ export default function About() {
                 <span className="text-white font-medium">November 2020</span> by{' '}
                 <span className="text-honda-red font-semibold">Leelamayi Automobiles</span>, bringing
                 Honda's premium motorcycling experience to Visakhapatnam. The dealership is operated as{' '}
-                <span className="text-honda-red font-semibold">{siteConfig.dealerName}</span>, an
+                <span className="text-honda-red font-bold uppercase tracking-wide">{siteConfig.dealerName}</span>, an
                 authorised Honda BigWing dealership.
               </p>
               <p>
@@ -53,7 +53,7 @@ export default function About() {
       {/* Dealership Photos */}
       <section className="py-20 bg-charcoal-dark border-t border-white/5">
         <div className="container-premium section-padding">
-          <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+          <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
             Our Showroom
           </p>
           <h2 className="text-white text-3xl md:text-4xl font-bold tracking-tight mb-12">

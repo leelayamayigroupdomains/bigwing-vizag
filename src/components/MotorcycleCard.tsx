@@ -7,7 +7,7 @@ export default function MotorcycleCard({ motorcycle }: { motorcycle: Motorcycle 
       to={`/motorcycles/${motorcycle.id}`}
       className="group block"
     >
-      <div className="relative overflow-hidden bg-charcoal-light aspect-[4/3]">
+      <div className="on-dark relative overflow-hidden bg-charcoal-light aspect-[4/3]">
         <img
           src={motorcycle.thumbnail}
           alt={motorcycle.name}
@@ -15,10 +15,10 @@ export default function MotorcycleCard({ motorcycle }: { motorcycle: Motorcycle 
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
         <div className="absolute inset-0 image-overlay" />
+        <span className="absolute left-4 top-4 z-10 inline-flex items-center rounded-full border border-white/20 bg-black/50 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-white shadow-sm backdrop-blur-md">
+          {motorcycle.category}
+        </span>
         <div className="absolute bottom-0 left-0 right-0 p-6">
-          <span className="text-honda-red text-xs font-semibold tracking-[0.2em] uppercase mb-2 block">
-            {motorcycle.category}
-          </span>
           <h3 className="text-white text-xl font-bold tracking-tight mb-1">
             {motorcycle.name}
           </h3>

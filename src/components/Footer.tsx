@@ -8,9 +8,11 @@ export default function Footer() {
           <p className="text-white text-sm md:text-base font-semibold tracking-tight">
             {siteConfig.brandName}
           </p>
-          <p className="text-white/50 text-[10px] sm:text-xs md:text-sm font-medium leading-tight">
-            An Authorised Honda BigWing Dealership operated by{' '}
-            <span className="text-honda-red font-medium">{siteConfig.dealerName}</span>
+          <p className="text-white/40 text-[10px] sm:text-xs md:text-sm font-medium leading-tight">
+            Authorized Dealer -{' '}
+            <span className="text-honda-red font-bold uppercase tracking-wide">
+              {siteConfig.dealerName}
+            </span>
           </p>
           <p className="text-white/20 text-[10px] md:text-xs tracking-wide">
             (c) {new Date().getFullYear()} {siteConfig.fullName}. All rights reserved.

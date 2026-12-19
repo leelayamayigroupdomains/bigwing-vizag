@@ -10,7 +10,7 @@ export default function ComingSoonCard() {
             backgroundSize: '18px 18px',
           }}
         />
-        <span className="relative text-honda-red text-xs font-semibold tracking-[0.3em] uppercase mb-3">
+        <span className="relative text-white/60 text-xs font-semibold tracking-[0.3em] uppercase mb-3">
           New Arrival
         </span>
         <h3 className="relative text-white text-2xl md:text-3xl font-bold tracking-tight mb-2">

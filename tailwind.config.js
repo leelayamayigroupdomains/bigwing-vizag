@@ -8,14 +8,15 @@ export default {
     extend: {
       colors: {
         honda: {
-          red: '#CC0000',
-          'red-dark': '#A30000',
+          red: 'rgb(var(--accent) / <alpha-value>)',
+          'red-dark': 'rgb(var(--accent-dark) / <alpha-value>)',
         },
         charcoal: {
-          DEFAULT: '#1a1a1a',
-          light: '#2a2a2a',
-          dark: '#0d0d0d',
+          DEFAULT: 'rgb(var(--surface) / <alpha-value>)',
+          light: 'rgb(var(--surface-2) / <alpha-value>)',
+          dark: 'rgb(var(--bg) / <alpha-value>)',
         },
+        white: 'rgb(var(--fg) / <alpha-value>)',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],

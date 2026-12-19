@@ -19,15 +19,15 @@ export default function MotorcycleDetail() {
       />
 
       {/* Hero Image */}
-      <section className="relative w-full h-[50vh] md:h-[60vh] bg-charcoal-dark overflow-hidden">
+      <section className="on-dark relative w-full h-[50vh] md:h-[60vh] bg-charcoal-dark overflow-hidden">
         <img
           src={motorcycle.heroImage}
           alt={motorcycle.name}
           className="absolute inset-0 w-full h-full object-contain object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-charcoal-dark/60 to-charcoal-dark" />
+        <div className="absolute inset-0 hero-overlay" />
         <div className="absolute inset-0 z-10 flex flex-col items-center justify-center px-6 text-center">
-          <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-2 animate-fade-in">
+          <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-2 animate-fade-in">
             {motorcycle.category}
           </p>
           <h1 className="text-white text-4xl md:text-6xl font-bold tracking-tight mb-2 animate-fade-in-up">
@@ -44,7 +44,7 @@ export default function MotorcycleDetail() {
         <div className="container-premium section-padding">
           {/* Overview */}
           <div className="max-w-3xl mb-14">
-            <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+            <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
               Overview
             </p>
             <h2 className="text-white text-3xl md:text-4xl font-bold tracking-tight mb-6">
@@ -65,7 +65,7 @@ export default function MotorcycleDetail() {
 
           {/* Specifications */}
           <div className="max-w-3xl">
-            <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+            <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
               Specifications
             </p>
             <div className="divide-y divide-white/5">
@@ -88,7 +88,7 @@ export default function MotorcycleDetail() {
       {/* Gallery */}
       <section className="py-20 bg-charcoal-dark border-t border-white/5">
         <div className="container-premium section-padding">
-          <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+          <p className="text-white/60 text-sm font-semibold tracking-[0.3em] uppercase mb-4">
             Gallery
           </p>
           <h2 className="text-white text-3xl md:text-4xl font-bold tracking-tight mb-12">

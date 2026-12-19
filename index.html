@@ -5,6 +5,15 @@
     <link rel="icon" type="image/png" href="/BigwingLogo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0d0d0d" />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem('theme') === 'light') {
+            document.documentElement.classList.add('light');
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta name="description" content="Honda BigWing Vizag - Premium motorcycle dealership in Visakhapatnam. Explore the full range of Honda premium motorcycles, book test rides, and experience excellence in service." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

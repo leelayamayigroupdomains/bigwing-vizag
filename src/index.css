@@ -3,6 +3,26 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --fg: 236 236 240; /* silver off-white text */
+    --bg: 20 20 20;
+    --surface: 30 30 30;
+    --surface-2: 38 38 38;
+    --accent: 220 76 76; /* #DC4C4C readable red (not flashy) */
+    --accent-dark: 196 59 59; /* #C43B3B */
+    --on-accent: 255 255 255; /* white text on accent */
+  }
+
+  html.light {
+    --fg: 24 24 27;
+    --bg: 247 247 248;
+    --surface: 255 255 255;
+    --surface-2: 240 240 242;
+    --accent: 192 57 43; /* #C0392B deeper brick red */
+    --accent-dark: 165 47 35; /* #A52F23 */
+    --on-accent: 255 255 255;
+  }
+
   html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
@@ -12,16 +32,19 @@
   body {
     @apply bg-charcoal-dark text-white font-sans;
     overflow-x: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
   }
 
   ::selection {
-    @apply bg-honda-red text-white;
+    background-color: rgb(var(--accent));
+    color: #ffffff;
   }
 }
 
 @layer components {
   .btn-primary {
-    @apply inline-flex items-center justify-center px-8 py-3.5 bg-honda-red text-white text-sm font-semibold tracking-widest uppercase transition-all duration-300 hover:bg-honda-red-dark hover:shadow-lg;
+    @apply inline-flex items-center justify-center px-8 py-3.5 bg-honda-red text-sm font-semibold tracking-widest uppercase transition-all duration-300 hover:bg-honda-red-dark hover:shadow-lg;
+    color: rgb(var(--on-accent));
   }
 
   .btn-secondary {
@@ -49,6 +72,10 @@
 }
 
 @layer utilities {
+  .on-dark {
+    --fg: 255 255 255;
+  }
+
   .opacity-0-init {
     opacity: 0;
   }
@@ -77,11 +104,11 @@
 }
 
 ::-webkit-scrollbar-track {
-  background: #0d0d0d;
+  background: rgb(var(--bg));
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #333;
+  background: rgb(var(--surface-2));
   border-radius: 3px;
 }
 
