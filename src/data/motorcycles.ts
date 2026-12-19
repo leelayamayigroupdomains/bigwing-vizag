@@ -31,46 +31,6 @@ export interface Motorcycle {
 
 export const motorcycles: Motorcycle[] = [
   {
-    id: 'cb750-hornet',
-    name: 'Honda CB750 Hornet',
-    tagline: 'Neo Sports Cafe',
-    category: 'Naked',
-    description:
-      'The CB750 Hornet is a modern middleweight naked that delivers punchy performance with its 755cc parallel-twin engine. Sharp styling, agile handling, and a lightweight chassis make it a thrilling street fighter.',
-    heroImage: '/bikes/CB750-hornet.webp',
-    thumbnail: '/bikes/CB750-hornet.webp',
-    gallery: ['/bikes/CB750-hornet.webp'],
-    specs: [
-      { label: 'Engine', value: '755cc, Liquid-cooled, Parallel-twin' },
-      { label: 'Max Power', value: '90.5 HP @ 9500 rpm' },
-      { label: 'Max Torque', value: '75 Nm @ 7250 rpm' },
-      { label: 'Transmission', value: '6-speed' },
-      { label: 'Kerb Weight', value: '190 kg' },
-      { label: 'Fuel Capacity', value: '15.5 litres' },
-    ],
-    priceRange: 'Rs. 10,49,000',
-  },
-  {
-    id: 'xl750-transalp',
-    name: 'Honda XL750 Transalp',
-    tagline: 'Adventure Touring',
-    category: 'Adventure',
-    description:
-      'The XL750 Transalp is a versatile adventure motorcycle built for both city streets and off-road trails. Its 755cc parallel-twin engine delivers smooth, usable power while the long-travel suspension absorbs every bump.',
-    heroImage: '/bikes/XL750.webp',
-    thumbnail: '/bikes/XL750.webp',
-    gallery: ['/bikes/XL750.webp'],
-    specs: [
-      { label: 'Engine', value: '755cc, Liquid-cooled, Parallel-twin' },
-      { label: 'Max Power', value: '90.5 HP @ 9500 rpm' },
-      { label: 'Max Torque', value: '75 Nm @ 7250 rpm' },
-      { label: 'Transmission', value: '6-speed' },
-      { label: 'Kerb Weight', value: '208 kg' },
-      { label: 'Fuel Capacity', value: '16.9 litres' },
-    ],
-    priceRange: 'Rs. 13,20,000',
-  },
-  {
     id: 'nx500',
     name: 'Honda NX500',
     tagline: 'Adventure Sports',

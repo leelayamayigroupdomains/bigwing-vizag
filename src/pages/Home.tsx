@@ -64,8 +64,8 @@ export default function Home() {
 
         {/* Content */}
         <div className="relative h-full flex flex-col items-center justify-center text-center px-6">
-          <div className="animate-fade-in-up">
-            <h1 className="text-white text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight mb-2">
+          <div className="animate-fade-in-up w-full">
+            <h1 className="text-white text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-tight mb-2 px-2">
               {siteConfig.brandName}
             </h1>
           </div>

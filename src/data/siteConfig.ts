@@ -1,5 +1,5 @@
 export const siteConfig = {
-  brandName: 'BigWing Vizag',
+  brandName: 'Honda BigWing Vizag',
   dealerName: 'Leela Honda',
   fullName: 'Leela Honda BigWing Vizag',
   phone: '073375 05151',

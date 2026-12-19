@@ -28,18 +28,12 @@ export default function Header() {
       >
         <div className="container-premium section-padding flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 group">
-            <div className="flex items-center gap-2">
-              <img src="/BigwingLogo.png" alt="BigWing Logo" className="h-16 w-auto border-0 outline-none ring-0" />
-              <div className="flex flex-col leading-none">
-                <span className="text-white font-bold text-xl md:text-2xl tracking-tight">
-                  {siteConfig.brandName}
-                </span>
-                <span className="text-honda-red text-[10px] md:text-xs font-semibold tracking-[0.2em] uppercase mt-0.5">
-                  by {siteConfig.dealerName}
-                </span>
-              </div>
-            </div>
+          <Link to="/" className="flex items-center group shrink-0">
+            <img
+              src="/bigwing-excites.png"
+              alt={siteConfig.brandName}
+              className="h-[31px] md:h-[37px] xl:h-[49px] w-auto mix-blend-screen"
+            />
           </Link>
 
           {/* Desktop Nav */}
@@ -92,7 +86,7 @@ export default function Header() {
                 <path d="M20.487 17.14l-4.065-3.696a1.001 1.001 0 00-1.391.043l-2.393 2.461c-.576-.11-1.734-.471-2.926-1.66-1.192-1.188-1.553-2.349-1.66-2.926l2.459-2.394a1 1 0 00.043-1.391L6.859 3.514a1 1 0 00-1.391-.087l-2.17 1.861a1 1 0 00-.291.649c-.015.25-.301 6.172 4.291 10.766C11.783 20.535 16.748 21 18.099 21c.202 0 .326-.006.359-.008a.998.998 0 00.648-.291l1.86-2.17a1 1 0 00-.086-1.391z" />
               </svg>
             </a>
-            <Link to="/contact" className="btn-primary">
+            <Link to="/contact" className="btn-primary text-[12px] px-[27px] py-[12px]">
               Book a Test Ride
             </Link>
           </div>

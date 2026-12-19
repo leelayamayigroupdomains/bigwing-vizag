@@ -11,12 +11,12 @@ export default function Contact() {
       />
 
       {/* Header */}
-      <section className="pt-32 pb-16 bg-charcoal-dark">
+      <section className="pt-32 pb-10 bg-charcoal-dark">
         <div className="container-premium section-padding">
           <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
             Get in Touch
           </p>
-          <h1 className="text-white text-4xl md:text-6xl font-bold tracking-tight mb-4">
+          <h1 className="text-white text-3xl md:text-5xl font-bold tracking-tight mb-4">
             Contact Us
           </h1>
           <p className="text-white/90 text-sm md:text-base font-semibold tracking-wide mb-4">
@@ -30,7 +30,7 @@ export default function Contact() {
       </section>
 
       {/* Contact Info + Map */}
-      <section className="py-20 bg-charcoal-dark border-t border-white/5">
+      <section className="pt-10 pb-20 bg-charcoal-dark border-t border-white/5">
         <div className="container-premium section-padding">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             {/* Contact Details */}

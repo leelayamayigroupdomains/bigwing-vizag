@@ -11,38 +11,41 @@ export default function About() {
         keywords="Honda BigWing Vizag, about us, motorcycle dealership Visakhapatnam, premium Honda dealer"
       />
 
-      {/* Header */}
-      <section className="pt-32 pb-16 bg-charcoal-dark">
-        <div className="container-premium section-padding">
-          <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
-            Our Story
-          </p>
-          <h1 className="text-white text-4xl md:text-6xl font-bold tracking-tight mb-4">
-            About BigWing Vizag
-          </h1>
-        </div>
-      </section>
-
-      {/* Intro */}
-      <section className="py-20 bg-charcoal-dark border-t border-white/5">
+      {/* Header + Intro */}
+      <section className="pt-32 pb-20 bg-charcoal-dark">
         <div className="container-premium section-padding">
           <div className="max-w-3xl">
-            <p className="text-white/70 text-xl md:text-2xl font-light leading-relaxed mb-8">
-              BigWing Vizag was established in <span className="text-white font-medium">November 2020</span> by{' '}
-              <span className="text-white font-medium">Leelamayi Automobiles</span>, bringing Honda's premium motorcycling
-              experience to Visakhapatnam. The dealership is operated as{' '}
-              <span className="text-white font-medium">{siteConfig.dealerName}</span>, an authorised Honda BigWing
-              dealership.
+            <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
+              Our Story
             </p>
-            <p className="text-white/50 text-lg leading-relaxed mb-6">
-              At Honda BigWing Vizag, we believe motorcycling is more than transportation. It is a passion, a lifestyle, and an expression of freedom.
-            </p>
-            <p className="text-white/50 text-lg leading-relaxed mb-6">
-              As an authorized Honda premium dealership in Visakhapatnam, we are dedicated to bringing the finest motorcycles to riders who demand excellence. From the agile CB300R to the versatile Transalp, every machine in our lineup represents the pinnacle of Japanese engineering.
-            </p>
-            <p className="text-white/50 text-lg leading-relaxed">
-              Our commitment extends beyond sales. We provide comprehensive after-sales support, genuine parts, and expert service to ensure your riding experience remains exceptional for years to come.
-            </p>
+            <h1 className="text-white text-3xl md:text-5xl font-bold tracking-tight mb-8">
+              About BigWing Vizag
+            </h1>
+            <div className="space-y-6 text-white/60 text-base md:text-lg leading-relaxed">
+              <p>
+                BigWing Vizag was established in{' '}
+                <span className="text-white font-medium">November 2020</span> by{' '}
+                <span className="text-honda-red font-semibold">Leelamayi Automobiles</span>, bringing
+                Honda's premium motorcycling experience to Visakhapatnam. The dealership is operated as{' '}
+                <span className="text-honda-red font-semibold">{siteConfig.dealerName}</span>, an
+                authorised Honda BigWing dealership.
+              </p>
+              <p>
+                At Honda BigWing Vizag, we believe motorcycling is more than transportation. It is a
+                passion, a lifestyle, and an expression of freedom.
+              </p>
+              <p>
+                As an authorised Honda premium dealership in Visakhapatnam, we are dedicated to bringing
+                the finest motorcycles to riders who demand excellence. From the classic CB350 to the
+                sporty NX500, every machine in our lineup represents the pinnacle of Japanese
+                engineering.
+              </p>
+              <p>
+                Our commitment extends beyond sales. We provide comprehensive after-sales support, genuine
+                parts, and expert service to ensure your riding experience remains exceptional for years to
+                come.
+              </p>
+            </div>
           </div>
         </div>
       </section>

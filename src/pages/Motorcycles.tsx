@@ -1,12 +1,9 @@
-import { useState } from 'react';
 import SEO from '../components/SEO';
 import MotorcycleCard from '../components/MotorcycleCard';
-import PricingModal from '../components/PricingModal';
+import ComingSoonCard from '../components/ComingSoonCard';
 import { motorcycles } from '../data/motorcycles';
 
 export default function Motorcycles() {
-  const [pricingMotorcycle, setPricingMotorcycle] = useState<typeof motorcycles[number] | null>(null);
-
   return (
     <>
       <SEO
@@ -16,12 +13,12 @@ export default function Motorcycles() {
       />
 
       {/* Page Header */}
-      <section className="pt-32 pb-16 bg-charcoal-dark">
+      <section className="pt-32 pb-10 bg-charcoal-dark">
         <div className="container-premium section-padding">
           <p className="text-honda-red text-sm font-semibold tracking-[0.3em] uppercase mb-4">
             The Lineup
           </p>
-          <h1 className="text-white text-4xl md:text-6xl font-bold tracking-tight mb-4">
+          <h1 className="text-white text-3xl md:text-5xl font-bold tracking-tight mb-4">
             Motorcycles
           </h1>
           <p className="text-white/50 text-lg max-w-2xl">
@@ -31,27 +28,17 @@ export default function Motorcycles() {
       </section>
 
       {/* Grid */}
-      <section className="py-16 bg-charcoal-dark">
+      <section className="pt-0 pb-16 bg-charcoal-dark">
         <div className="container-premium section-padding">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
             {motorcycles.map((motorcycle) => (
-              <MotorcycleCard
-                key={motorcycle.id}
-                motorcycle={motorcycle}
-                onPriceClick={setPricingMotorcycle}
-              />
+              <MotorcycleCard key={motorcycle.id} motorcycle={motorcycle} />
             ))}
+            <ComingSoonCard key="coming-soon-1" />
+            <ComingSoonCard key="coming-soon-2" />
           </div>
         </div>
       </section>
-
-      {/* Pricing floating card (rendered outside any link so backdrop clicks don't navigate) */}
-      {pricingMotorcycle && (
-        <PricingModal
-          motorcycle={pricingMotorcycle}
-          onClose={() => setPricingMotorcycle(null)}
-        />
-      )}
     </>
   );
 }
